@@ -346,9 +346,9 @@
   }
 
   function renderVerse() {
-    var picks = ["菊池桃子", "诗作", "多少遗恨"];
-    var found = picks.map(function (t) {
-      return D.essays.filter(function (e) { return e.title === t; })[0];
+    var picks = ["night-192", "night-200", "night-196"];
+    var found = picks.map(function (id) {
+      return INDEX.get(id);
     }).filter(Boolean);
     $("verse-set").innerHTML = found.map(function (e) {
       return '<div class="verse-card">' +
