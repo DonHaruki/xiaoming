@@ -384,12 +384,12 @@
     if (!box) return;
     var seq = null;
     var label = "";
-    if (item.thread && byThread[item.thread] && byThread[item.thread].length > 1) {
-      seq = byThread[item.thread];
-      label = "脉络 · " + item.thread;
-    } else if (item.category === "单车志" && bikeSeries.length > 1) {
+    if (item.category === "单车志" && bikeSeries.length > 1) {
       seq = bikeSeries;
       label = "单车志";
+    } else if (item.thread && byThread[item.thread] && byThread[item.thread].length > 1) {
+      seq = byThread[item.thread];
+      label = "脉络 · " + item.thread;
     }
     if (!seq) {
       box.hidden = true;
