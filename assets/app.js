@@ -613,7 +613,7 @@
     var jumpBtn = ev.target.closest(".status-jump[data-jump]");
     if (jumpBtn) {
       var target = $(jumpBtn.dataset.jump);
-      if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+      if (target) target.scrollIntoView({ behavior: "auto", block: "start" });
     }
   });
 
@@ -640,7 +640,7 @@
     var dest = hitBands.indexOf("day") !== -1 ? "day"
       : (hitBands.indexOf("dusk") !== -1 ? "dusk"
         : (hitBands.indexOf("night") !== -1 ? "night" : "day"));
-    $(dest).scrollIntoView({ behavior: "smooth", block: "start" });
+    $(dest).scrollIntoView({ behavior: "auto", block: "start" });
     if (dest === "day") $("q").focus({ preventScroll: true });
   });
 
